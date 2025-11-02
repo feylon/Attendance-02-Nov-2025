@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+
+/* Theme colors */
+
+:root {
+    --dark: #17264d;
+    --dark: #17264d;
+    --dark-hover: #1e3a6a;
+    --darkbg: #02080c;
+}
+
+/* *Theme colors */
+
+.loader {
+    width: 14px;
+    height: 14px;
+    border: 3px solid #FFF;
+    border-bottom-color: transparent;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+}
+
+
+.loading {
+  width: 24px;
+  height: 24px;
+  border: 3px solid #000; /* light */
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 0.6s linear infinite;
+}
+
+.dark .loading {
+  border-color: #fff; 
+  border-bottom-color: transparent;
+}
+
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
